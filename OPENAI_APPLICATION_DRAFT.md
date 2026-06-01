@@ -6,7 +6,7 @@ repository, your role, and your maintenance plan before submitting.
 ## GitHub Repository URL
 
 ```text
-https://github.com/YOUR_USERNAME/oss-maintainer-board
+https://github.com/yuki1407322-del/oss-maintainer-board
 ```
 
 ## Role
