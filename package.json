@@ -1,0 +1,28 @@
+{
+  "name": "oss-maintainer-board",
+  "version": "0.1.0",
+  "description": "A small React app for planning open-source maintainer workflows.",
+  "private": false,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "check": "vite build"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "^5.0.0",
+    "vite": "^7.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "keywords": [
+    "react",
+    "open-source",
+    "maintainer",
+    "codex",
+    "triage",
+    "release"
+  ]
+}
